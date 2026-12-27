@@ -9,6 +9,7 @@ The project brings a small virtual companion to life through procedural animatio
 ## Preview
 
 ![Ember](hello.webp)
+![Ember](room.webp)
 
 ## Features
 
