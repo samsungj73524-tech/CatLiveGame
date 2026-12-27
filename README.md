@@ -6,17 +6,23 @@ Link: [CatLiveGame](https://catlivegame.onrender.com)
 
 The project brings a small virtual companion to life through procedural animation, physics-based interactions, and a customizable appearance. Users can interact with the cat, play with it, change its behavior, and explore its skeletal structure.
 
+## Preview
+
+![Ember](hello.webp)
+
 ## Features
 
 - **Interactive 3D cat** — a detailed animated cat model rendered with Three.js.
 - **Particle-based appearance** — a distinctive visual presentation.
 - **Customizable appearance** — choose between different coat colors.
+![Customizable appearance](coats.png)
 - **Natural interactions** — pet the cat, lift it by the scruff, move its paws, and observe its reactions.
 - **Ball interaction** — throw a ball and let the cat chase and play with it.
 - **Sleep mode** — let the cat rest or wake it up.
 - **Animations** — stretching, blinking, movement, and facial reactions.
 - **Skeletal editing** — display the cat's rig and manually adjust its pose.
 - **Alternative shape mode** — switch the cat's appearance to a block-based form.
+![Alternative shape mode](blocks.png)
 - **Adjustable settings** — customize movement speed, interaction sensitivity, sound volume, and physics parameters.
 - **Responsive interface** — designed for both desktop and mobile devices.
 
